@@ -5,7 +5,7 @@ MediConnect is a modern, responsive healthcare discovery website designed to mak
 
 ## 🌐 Live Demo
 
-*Coming soon — deployment link will be added here.*
+https://medi-connect-eight-jade.vercel.app/
 
 ## ✨ Features
 
